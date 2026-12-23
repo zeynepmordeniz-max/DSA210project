@@ -1,5 +1,5 @@
 # Music channels that the "- Topic" / "VEVO" name rule does not catch.
-# Used only for the music vs. other split.
+# Checked by hand; used only for the music vs. other split.
 DokuzSekiz Müzik
 netd müzik
 Kenan Doğulu
