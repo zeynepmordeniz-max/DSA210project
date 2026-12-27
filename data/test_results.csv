@@ -1,0 +1,10 @@
+test,videos,sessions,eligible,same_channel,observed_rate,expected_rate,expected_low,expected_high,p_value
+Primary: 30 min sessions,310,85,225,49,0.218,0.136,0.12,0.156,0.0001
+60 min sessions,310,58,252,62,0.246,0.137,0.115,0.163,0.0001
+90 min sessions,310,51,259,64,0.247,0.139,0.116,0.162,0.0001
+Back-to-back repeats removed,307,83,224,48,0.214,0.132,0.116,0.152,0.0001
+Skips under 30 s removed,285,86,199,40,0.201,0.13,0.111,0.151,0.0001
+Most-watched channel removed,292,76,216,45,0.208,0.124,0.106,0.144,0.0001
+Shuffled within music / other,310,85,225,49,0.218,0.142,0.124,0.16,0.0001
+Music to music only,310,85,159,19,0.119,0.036,0.019,0.057,0.0001
+Other to other only,310,85,57,30,0.526,0.461,0.421,0.509,0.0063
